@@ -1,7 +1,11 @@
 #!/bin/bash
 
-# Arquivo de configuração dos servidores
-SERVER_CONFIG="servers.conf"
+# Definir o diretório do script e o diretório raiz do projeto
+PROJECT_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" &>/dev/null && pwd)"
+export PROJECT_ROOT
+
+# Definir caminhos de arquivos relativos à raiz do projeto
+SERVER_CONFIG="${PROJECT_ROOT}/servers.conf" # Caminho para o arquivo de configuração dos servidores
 
 # Função para exibir o menu principal
 show_main_menu() {
